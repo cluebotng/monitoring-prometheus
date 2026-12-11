@@ -4,7 +4,7 @@ import subprocess
 from pathlib import PosixPath
 
 WORKSPACE_DIR = PosixPath("/workspace")
-TARGET_RELEASE = "3.16.0"
+TARGET_RELEASE = "3.17.0"
 
 
 def download_release():
